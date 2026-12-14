@@ -1,0 +1,34 @@
+{
+  "slug": "fragrance-shelf",
+  "name": "Fragrance Shelf",
+  "description": "A personal perfume-collection website showing the fragrances I own, with scent-note pyramids, longevity, vibe and weather guidance for each bottle, a wishlist, search and filters, and a light and dark theme.",
+  "category": "web-app",
+  "technologies": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "status": "completed",
+  "context": "Personal project.",
+  "visibility": "public",
+  "reviewStatus": "verified",
+  "demoUrl": "https://muhaimin-mashrafi.github.io/fragrance-shelf/",
+  "github": {
+    "repo": "Muhaimin-Mashrafi/fragrance-shelf",
+    "url": "https://github.com/Muhaimin-Mashrafi/fragrance-shelf",
+    "isPrivate": false
+  },
+  "details": {
+    "overview": "Fragrance Shelf is a single-page site for showing my perfume collection: ten bottles I own, each with a description, a top, heart and base note pyramid with icons, and guidance on longevity, vibe and the weather it suits, plus a wishlist.",
+    "features": [
+      "Collection grid with search, sorting, family filters, a weather filter and favourites",
+      "Detail pop-up for each bottle with a scent-note pyramid, longevity, vibe tags and the temperature range it suits",
+      "A 'What should I wear today?' picker",
+      "Light and dark themes, with light as the default",
+      "Animated landing intro and a contact section"
+    ],
+    "architecture": [
+      "A single self-contained HTML file with inline CSS and vanilla JavaScript, hosted on GitHub Pages."
+    ]
+  }
+}
