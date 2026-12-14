@@ -8,6 +8,6 @@ export const portfolioConfig = {
   githubUser: "Muhaimin-Mashrafi",
   projectTopic: "portfolio",
   autoDiscover: false,
-  featured: ["cropverse"] as string[],
+  featured: ["cropverse", "fragrance-shelf"] as string[],
   excluded: [] as string[],
 };
